@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 100px;
+    background-image: url("img/fundo.jpg");
+    background-position: center;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+.caixa-conteudo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.caixa-texto {
+    width: 600px;
+}
+
+h1 {
+    color: #0c0a0a;
+    font-weight: 800;
+    /*Espessura da fonte */
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #000000;
+    font-weight: 600;
+    /*Espessura da fonte */
+    font-size: 60px;
+}
+
+.texto-starbucks {
+    color: #017143;
+    font-weight: 900;
+    font-size: 70px;
+}
+
+.paragrafo {
+    font-size: 16px;
+    color: #f5f5fcf3;
+}
+
+button {
+    background-color: #017143;
+    color: #fff;
+    margin-top: 30px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: #00b368;
+}
+
+.logo {
+    width: 80px;
+}
+
+.caixa-imagem {
+    width: 300px;
+    height: 450px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -50px;
+    padding-left: 1170px;
+    position: fixed;
+    z-index:-1;
+}
+
+.imagem-copo {
+    width: 300px;
+}
+
+.caixa-menu {
+    display:flex;
+    justify-content: center; 
+}
+
+.botao-menu {
+    width: 80px;
+    cursor: pointer;
+    margin:10px;
+    transition: 0.5s;
+    
+  
+}
+
+.botao-menu:hover {
+    transform: translatey(-30px)
+}
+
+.circulo {
+    background-color: #017143;
+    width: 100%;
+    height: 100%;
+    /* 1. Mudar para FIXO para fixar na tela */
+    position: fixed; 
+    
+    /* 2. Definir o canto: zero da borda inferior e zero da borda direita */
+    bottom: 0;
+    right: 0;
+    left: initial; /* Garantir que o 'left' não interfira */
+    top: initial; /* Garantir que o 'top' não interfira */
+    
+    /* 3. Ajustar o clip-path para ancorar no novo canto */
+    clip-path: circle(550px at right -50px bottom 50px); 
+    
+    z-index: -1;
+
+    
+}
+
+
+
+#containerFormulario {
+    display: none; /* Oculta o formulário inicialmente */
+    margin-top: -100px;
+    padding: 20px;
+    margin-left: -100px;
+    border: 1px solid #ccc;
+    width: 400px;
+    
+     
+}
+
+button {
+    margin-top: 10px;
+}
+
